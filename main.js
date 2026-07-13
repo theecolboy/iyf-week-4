@@ -302,6 +302,15 @@ function isPalindrome(value) {
     return normalized === reverseString(normalized);
 }
 
+console.log("Day 1 FizzBuzz:", fizzBuzz(100));
+console.log("Day 2 Reverse String:", reverseString("hello"));
+console.log("Day 3 Largest Number:", findLargestWithLoop([12, 45, 7, 99, 23]));
+console.log("Day 3 Largest Number with reduce:", findLargestWithReduce([12, 45, 7, 99, 23]));
+console.log("Day 4 Remove Duplicates with Set:", removeDuplicatesWithSet([1, 2, 2, 3, 4, 4, 5]));
+console.log("Day 4 Remove Duplicates with filter:", removeDuplicatesWithFilter([1, 2, 2, 3, 4, 4, 5]));
+console.log("Day 5 Palindrome racecar:", isPalindrome("racecar"));
+console.log("Day 5 Palindrome phrase:", isPalindrome("A man a plan a canal Panama"));
+
 function renderCalculator() {
     const form = document.querySelector("#calculator-form");
     const result = document.querySelector("#calculator-result");
@@ -379,12 +388,14 @@ function renderStudentForm() {
 function renderChallenges() {
     const output = document.querySelector("#challenge-output");
     const challengeCards = [
-        ["FizzBuzz", fizzBuzz(15).join(", ")],
-        ["Reverse String", `hello -> ${reverseString("hello")}`],
-        ["Largest Number", `[3, 19, 7] -> ${findLargestWithLoop([3, 19, 7])}`],
-        ["Remove Duplicates", `[1, 2, 2, 3] -> ${removeDuplicatesWithSet([1, 2, 2, 3]).join(", ")}`],
-        ["Palindrome", `racecar -> ${isPalindrome("racecar")}`],
-        ["Star Triangle", starTriangle(4)]
+        ["Day 1: FizzBuzz", fizzBuzz(30).join(", ")],
+        ["Day 2: Reverse a String", `hello -> ${reverseString("hello")}`],
+        ["Day 3: Find Largest Number", `[12, 45, 7, 99, 23] -> ${findLargestWithLoop([12, 45, 7, 99, 23])}`],
+        ["Day 3: Largest with Reduce", `[12, 45, 7, 99, 23] -> ${findLargestWithReduce([12, 45, 7, 99, 23])}`],
+        ["Day 4: Remove Duplicates with Set", `[1, 2, 2, 3, 4, 4, 5] -> ${removeDuplicatesWithSet([1, 2, 2, 3, 4, 4, 5]).join(", ")}`],
+        ["Day 4: Remove Duplicates with Filter", `[1, 2, 2, 3, 4, 4, 5] -> ${removeDuplicatesWithFilter([1, 2, 2, 3, 4, 4, 5]).join(", ")}`],
+        ["Day 5: Palindrome Checker", `racecar -> ${isPalindrome("racecar")}; A man a plan a canal Panama -> ${isPalindrome("A man a plan a canal Panama")}`],
+        ["Bonus: Star Triangle", starTriangle(4)]
     ];
 
     output.innerHTML = challengeCards.map(([title, value]) => `

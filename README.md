@@ -32,6 +32,18 @@ Repository:
 - Variables, operators, functions, control flow, arrays, objects, and array methods
 - Daily challenges for FizzBuzz, string reversal, largest number, duplicate removal, and palindrome checking
 
+## Daily Challenges
+
+| Day | Challenge | Solution Function |
+| --- | --- | --- |
+| 1 | FizzBuzz from 1-100 | `fizzBuzz()` |
+| 2 | Reverse a string | `reverseString()` |
+| 3 | Find the largest number | `findLargestWithLoop()` and `findLargestWithReduce()` |
+| 4 | Remove duplicates | `removeDuplicatesWithSet()` and `removeDuplicatesWithFilter()` |
+| 5 | Palindrome checker | `isPalindrome()` |
+
+The daily challenge results are shown on the web page and logged in the browser console.
+
 ## Files
 
 - `index.html` - the interactive page
