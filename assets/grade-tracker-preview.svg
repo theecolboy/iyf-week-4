@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-label="Student grade tracker preview">
+  <rect width="1000" height="520" rx="8" fill="#fbfaf8"/>
+  <rect x="46" y="42" width="908" height="436" rx="8" fill="#ffffff" stroke="#d7d2c8" stroke-width="3"/>
+  <text x="82" y="101" fill="#146c63" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Student Grade Tracker</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="82" y="135" width="256" height="70" rx="8" fill="#fffefd" stroke="#d7d2c8"/>
+    <text x="106" y="166" fill="#202124" font-size="20" font-weight="700">Alice</text>
+    <text x="106" y="190" fill="#5f6368" font-size="16">Average 91.67</text>
+    <circle cx="304" cy="170" r="24" fill="#f7b538"/>
+    <text x="295" y="179" fill="#251a00" font-size="22" font-weight="700">A</text>
+    <rect x="82" y="220" width="256" height="70" rx="8" fill="#fffefd" stroke="#d7d2c8"/>
+    <text x="106" y="251" fill="#202124" font-size="20" font-weight="700">Bob</text>
+    <text x="106" y="275" fill="#5f6368" font-size="16">Average 78.33</text>
+    <circle cx="304" cy="255" r="24" fill="#f7b538"/>
+    <text x="296" y="264" fill="#251a00" font-size="22" font-weight="700">C</text>
+    <rect x="82" y="305" width="256" height="70" rx="8" fill="#fffefd" stroke="#d7d2c8"/>
+    <text x="106" y="336" fill="#202124" font-size="20" font-weight="700">Charlie</text>
+    <text x="106" y="360" fill="#5f6368" font-size="16">Average 61.00</text>
+    <circle cx="304" cy="340" r="24" fill="#f7b538"/>
+    <text x="296" y="349" fill="#251a00" font-size="22" font-weight="700">D</text>
+    <rect x="386" y="135" width="250" height="240" rx="8" fill="#eef9f7" stroke="#b7ded9"/>
+    <text x="414" y="176" fill="#0e4d47" font-size="22" font-weight="700">Class Summary</text>
+    <text x="414" y="218" fill="#202124" font-size="18">Math average: 75.67</text>
+    <text x="414" y="252" fill="#202124" font-size="18">English average: 79.33</text>
+    <text x="414" y="286" fill="#202124" font-size="18">Science average: 76.00</text>
+    <text x="414" y="320" fill="#202124" font-size="18">Top student: Alice</text>
+    <rect x="684" y="135" width="196" height="240" rx="8" fill="#146c63"/>
+    <text x="716" y="180" fill="#ffffff" font-size="22" font-weight="700">Report Card</text>
+    <text x="716" y="224" fill="#ffffff" font-size="17">math: 95 (A)</text>
+    <text x="716" y="254" fill="#ffffff" font-size="17">english: 88 (B)</text>
+    <text x="716" y="284" fill="#ffffff" font-size="17">science: 92 (A)</text>
+    <text x="716" y="330" fill="#f7b538" font-size="18" font-weight="700">Average: 91.67</text>
+  </g>
+</svg>

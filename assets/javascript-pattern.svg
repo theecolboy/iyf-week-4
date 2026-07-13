@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="JavaScript pattern">
+  <rect width="1200" height="700" fill="#146c63"/>
+  <g fill="none" stroke="#f7b538" stroke-width="3" opacity="0.35">
+    <path d="M90 140h140v140H90zM970 390h130v130H970zM680 70h190v95H680z"/>
+    <path d="M190 510c80-100 180-100 260 0s180 100 260 0 180-100 260 0"/>
+    <path d="M1050 85l60 60-60 60M150 360l-60 60 60 60"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" opacity="0.45">
+    <text x="128" y="226" fill="#ffffff" font-size="64">JS</text>
+    <text x="718" y="135" fill="#ffffff" font-size="42">const</text>
+    <text x="996" y="470" fill="#ffffff" font-size="52">()</text>
+    <text x="420" y="330" fill="#f7b538" font-size="76">{ }</text>
+    <text x="760" y="575" fill="#ffffff" font-size="46">array.map()</text>
+  </g>
+</svg>

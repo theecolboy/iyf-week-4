@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 4 JavaScript Fundamentals | Stephen Ndungu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div>
+            <p class="eyebrow">Week 4 JavaScript Fundamentals</p>
+            <h1>Calculator and Student Grade Tracker</h1>
+            <p class="intro">
+                Interactive JavaScript practice covering variables, operators, functions,
+                control flow, arrays, objects, and array methods.
+            </p>
+        </div>
+        <div class="author-card" aria-label="Project author">
+            <span>Author</span>
+            <strong>Stephen Ndungu</strong>
+        </div>
+    </header>
+
+    <main>
+        <section class="panel calculator-panel" aria-labelledby="calculator-heading">
+            <div class="section-title">
+                <p class="eyebrow">Mini Project 1</p>
+                <h2 id="calculator-heading">Interactive Calculator</h2>
+            </div>
+
+            <form id="calculator-form" class="tool-grid">
+                <label>
+                    First number
+                    <input id="num1" type="number" step="any" value="10" required>
+                </label>
+
+                <label>
+                    Operator
+                    <select id="operator" required>
+                        <option value="+">+ Add</option>
+                        <option value="-">- Subtract</option>
+                        <option value="*">* Multiply</option>
+                        <option value="/">/ Divide</option>
+                        <option value="%">% Modulus</option>
+                        <option value="**">** Power</option>
+                    </select>
+                </label>
+
+                <label>
+                    Second number
+                    <input id="num2" type="number" step="any" value="5" required>
+                </label>
+
+                <button type="submit">Calculate</button>
+            </form>
+
+            <output id="calculator-result" class="result-box">10 + 5 = 15</output>
+        </section>
+
+        <section class="panel" aria-labelledby="tracker-heading">
+            <div class="section-title">
+                <p class="eyebrow">Mini Project 2</p>
+                <h2 id="tracker-heading">Student Grade Tracker</h2>
+            </div>
+
+            <form id="student-form" class="tool-grid student-grid">
+                <label>
+                    Student name
+                    <input id="student-name" type="text" value="Diana" required>
+                </label>
+                <label>
+                    Math
+                    <input id="math-grade" type="number" min="0" max="100" value="84" required>
+                </label>
+                <label>
+                    English
+                    <input id="english-grade" type="number" min="0" max="100" value="91" required>
+                </label>
+                <label>
+                    Science
+                    <input id="science-grade" type="number" min="0" max="100" value="76" required>
+                </label>
+                <button type="submit">Add Student</button>
+            </form>
+
+            <div class="tracker-layout">
+                <div>
+                    <h3>Class List</h3>
+                    <div id="student-list" class="student-list"></div>
+                </div>
+                <div>
+                    <h3>Class Summary</h3>
+                    <div id="class-summary" class="summary-list"></div>
+                </div>
+            </div>
+
+            <pre id="report-card" class="report-card" aria-live="polite"></pre>
+        </section>
+
+        <section class="panel practice-panel" aria-labelledby="practice-heading">
+            <div class="section-title">
+                <p class="eyebrow">Daily Challenges</p>
+                <h2 id="practice-heading">JavaScript Practice Output</h2>
+            </div>
+            <div id="challenge-output" class="challenge-grid"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built by Stephen Ndungu for IYF Week 4 JavaScript Fundamentals.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
